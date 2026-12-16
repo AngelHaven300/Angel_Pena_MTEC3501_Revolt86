@@ -36,11 +36,11 @@ Prof. David Smith
 
 ---
 
-[`Revolt 86 - Process Diagram`](docs/01_speculation/Process_Diagram.png)
+[`Revolt 86 - Process Diagram`](docs/03_design/Process_Diagram.png)
 
 ---
 
-[`Revolt 86 - Fall 2026 Roadmap`](docs/01_speculation/REVOLT86_Fall_2026_RoadMap.png)
+[`Revolt 86 - Fall 2026 Roadmap`](docs/03_design/REVOLT86_Fall_2026_RoadMap.png)
 
 ---
 
